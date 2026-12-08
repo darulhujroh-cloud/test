@@ -1,19 +1,19 @@
-# Project Name
+# Nama Proyek
 
-Brief description of the project.
+Deskripsi singkat mengenai proyek.
 
-## Installation
-
-```bash
-# Installation instructions
-```
-
-## Usage
+## Instalasi
 
 ```bash
-# Usage examples
+# Instruksi instalasi
 ```
 
-## License
+## Penggunaan
+
+```bash
+# Contoh penggunaan
+```
+
+## Lisensi
 
 MIT
